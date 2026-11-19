@@ -300,7 +300,7 @@ export default function App() {
                       <span className="text-sm text-cv-muted">2026</span>
                     </div>
                     <p className="mt-0.5 text-sm font-medium text-cv-muted">
-                      On-the-Job Training (OJT) - Developer
+                      Web Developer
                     </p>
                     <p className="mt-1 leading-relaxed text-cv-muted">
                       Developed ERP systems and modular packages for the company and its clients. Worked on the
