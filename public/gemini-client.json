@@ -1,5 +1,5 @@
 {
-  "client_id": "https://YOUR-IVONNEDEV-URL/gemini-client.json",
+  "client_id": "https://ivonne-dev.vercel.app/gemini-client.json",
   "client_name": "Gemini Vercel Connector",
   "redirect_uris": [
     "https://oauth-redirect.googleusercontent.com/r/user_bound_custom-mcp-0ad13bdd33bd463d4c1483f9"
